@@ -7,22 +7,22 @@ Aquí encontrarás la documentación necesaria para entender la **arquitectura**
 
 ## 📚 Contenido principal
 
-- [Arquitectura del proyecto](./Arquitectura.md)  
+- [Arquitectura del proyecto](Arquitectura)  
   Explicación detallada de Clean Architecture en Django, estructura de apps, capas (`domain`, `application`, `infrastructure`) y reglas de dependencia.  
 
-- [Reglas para crear apps](./Reglas-Crear-Apps.md)  
+- [Reglas para crear apps](Reglas-Crear-Apps)  
   Checklist para decidir cuándo crear una app nueva, qué va en CRUD y qué va en consultas.  
 
-- [Ejemplos de casos de uso](./Casos-Uso.md)  
+- [Ejemplos de casos de uso](Casos-Uso)  
   Ejemplos implementados paso a paso:  
   - CRUD de instituciones  
   - Consulta de “Top 10 instituciones”  
   - Registros agrupados por estatus  
 
-- [Buenas prácticas](./Buenas-Practicas.md)  
+- [Buenas prácticas](Buenas-Practicas)  
   Normas de estilo, convenciones de nombres, commits y organización de tests.  
 
-- [Guías de instalación](./Instalacion.md)  
+- [Guías de instalación](Instalacion)  
   Configuración del entorno, dependencias y ejecución del proyecto.  
 
 ---
